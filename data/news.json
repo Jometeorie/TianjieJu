@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026.12",
+    "icon": "📄",
+    "text": "Can coding agents add new features without breaking earlier ones? Our new survey, From Tasks to Projects, explores how to evaluate and train agents that work on the same software project over time.",
+    "link": {
+      "label": "From Tasks to Projects",
+      "url": "https://arxiv.org/abs/2612.21569"
+    }
+  },
+  {
     "date": "2026.11",
     "icon": "🚀",
     "text": "We are excited to release MUSE (Metacognitive Unison Self-Evolution), a prototype that helps agents diagnose capability gaps and improve through their own interactions!",
