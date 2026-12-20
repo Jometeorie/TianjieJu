@@ -10,8 +10,8 @@
   },
   {
     "date": "2026.12",
-    "icon": "📄",
-    "text": "Can coding agents add new features without breaking earlier ones? Our new survey, From Tasks to Projects, explores how to evaluate and train agents that work on the same software project over time.",
+    "icon": "🚀",
+    "text": "We are excited to release From Tasks to Projects, a survey of how to train and evaluate coding agents that work on the same software project over time!",
     "link": {
       "label": "From Tasks to Projects",
       "url": "https://arxiv.org/abs/2612.21569"
