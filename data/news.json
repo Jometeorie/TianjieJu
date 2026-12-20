@@ -1,6 +1,15 @@
 [
   {
     "date": "2026.12",
+    "icon": "🎉",
+    "text": "Our paper UrbanGround has been accepted to ICLR 2027. See you in California!",
+    "link": {
+      "label": "UrbanGround",
+      "url": "https://urbanground.github.io/"
+    }
+  },
+  {
+    "date": "2026.12",
     "icon": "📄",
     "text": "Can coding agents add new features without breaking earlier ones? Our new survey, From Tasks to Projects, explores how to evaluate and train agents that work on the same software project over time.",
     "link": {
