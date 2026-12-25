@@ -11,6 +11,15 @@
   {
     "date": "2026.12",
     "icon": "🚀",
+    "text": "We are excited to release Spatial Intelligence, a handbook on how AI systems perceive, reason about, and act in the physical world!",
+    "link": {
+      "label": "Spatial Intelligence",
+      "url": "https://spatial-agi.github.io/"
+    }
+  },
+  {
+    "date": "2026.12",
+    "icon": "🚀",
     "text": "We are excited to release CellScientist, an AI research agent for single-cell and spatial omics!",
     "link": {
       "label": "CellScientist",
@@ -24,15 +33,6 @@
     "link": {
       "label": "Omni-Agent",
       "url": "https://omni-verses.github.io/Omni-Agent/"
-    }
-  },
-  {
-    "date": "2026.12",
-    "icon": "🚀",
-    "text": "We are excited to release Spatial Intelligence, a handbook on how AI systems perceive, reason about, and act in the physical world!",
-    "link": {
-      "label": "Spatial Intelligence",
-      "url": "https://spatial-agi.github.io/"
     }
   },
   {
