@@ -4,6 +4,34 @@ Images selected from the corresponding papers or their authors’ project pages 
 
 The personality-editing thumbnail combines the paper’s probing and editing diagrams.
 
+## CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data
+
+Local image `cellscientist.webp` (1400 × 802) shows the overview from the project page, converted to WebP.
+
+- Source: https://cellscientist.github.io/assets/figure1.png
+- Paper and attribution: https://arxiv.org/abs/2612.39806
+
+## Omni-Agent: Harnessing Agents for Any Modality
+
+Local image `omni-agent.webp` (784 × 382) shows the overview from the paper, converted to WebP.
+
+- Source: https://arxiv.org/html/2612.35524v1/fig_hero.png
+- Paper and attribution: https://arxiv.org/abs/2612.35524
+
+## Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
+
+Local image `spatial-intelligence.webp` (1500 × 1889) reproduces the illustrated handbook overview from the project page.
+
+- Source: https://spatial-agi.github.io/assets/img/world.webp
+- Paper and attribution: https://arxiv.org/abs/2612.31362
+
+## Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?
+
+Local image `toy-challenge.webp` (1400 × 831) shows the overview from the paper, converted to WebP.
+
+- Source: https://arxiv.org/html/2612.26079v2/fig01_overview.png
+- Paper and attribution: https://arxiv.org/abs/2612.26079
+
 ## Metacognitive Unison Self-Evolution
 
 Local image `muse.webp` (1400 × 973) reproduces Figure 4, the MUSE framework overview, with resizing and WebP conversion.

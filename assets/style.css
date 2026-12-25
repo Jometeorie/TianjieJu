@@ -846,6 +846,17 @@ code {
   }
 }
 
+@media (max-width: 540px) {
+  .news-scroll {
+    max-height: 17rem;
+  }
+
+  #news-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
 @media (max-width: 960px) {
   .brand-text {
     display: none;

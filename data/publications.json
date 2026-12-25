@@ -1,5 +1,92 @@
 [
   {
+    "title": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data",
+    "authors": "Yuyang Sun, Tianjie Ju, Xiaotian Wang, Hao Fei",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39806",
+      "pdf": "https://arxiv.org/pdf/2612.39806",
+      "code": "https://github.com/CellScientist/CellScientist",
+      "project": "https://cellscientist.github.io/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/cellscientist.webp",
+      "alt": "Overview of CellScientist and how it connects biological knowledge with data analysis",
+      "width": 1400,
+      "height": 802
+    }
+  },
+  {
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "authors": "Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35524",
+      "huggingface": "https://huggingface.co/papers/2612.35524",
+      "pdf": "https://arxiv.org/pdf/2612.35524",
+      "code": "https://github.com/Omni-Verses/Omni-Agent",
+      "project": "https://omni-verses.github.io/Omni-Agent/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/omni-agent.webp",
+      "alt": "Omni-Agent answering questions about a satellite image, a vibration signal, and a video",
+      "width": 784,
+      "height": 382
+    }
+  },
+  {
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu (Bryan) Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, Elisa Ricci, Nanyun Peng, Paul Pu Liang, Ziwei Liu, Heng Ji, Steven K. Feiner, Kai-Wei Chang, Jianfei Cai, Jiebo Luo, Yong Jae Lee, Nicu Sebe, Andrew J. Davison, Ming-Hsuan Yang, Hao Fei",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31362",
+      "huggingface": "https://huggingface.co/papers/2612.31362",
+      "pdf": "https://arxiv.org/pdf/2612.31362",
+      "code": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+      "project": "https://spatial-agi.github.io/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/spatial-intelligence.webp",
+      "alt": "Illustrated map of the handbook, from spatial representations at the center to real-world applications along the coast",
+      "width": 1500,
+      "height": 1889
+    }
+  },
+  {
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "authors": "Tongxu Luo, Jiaxi Bi, Zilong Huang, Yuxuan Cheng, Chenglong Shi, Yuxin Chen, Yi Zhang, Minghao Wu, Ziang Ye, Tianjie Ju, Aiden Lin, Guo Zhu, Chenming Xu, Hejia Zhang, Shengnan Chen, Yibo Zhang, Shuyi Zhang, Hao Qin, Fan Bu, Longtai Xie, Xiaotong Zhang, Fei Xiong, Benyou Wang, David Tang, Xierui Song",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26079",
+      "huggingface": "https://huggingface.co/papers/2612.26079",
+      "pdf": "https://arxiv.org/pdf/2612.26079",
+      "code": "https://github.com/bijiaxihh/Toy-Challenge",
+      "project": "https://arkevo.ai/blog/how-well-have-visual-agents-mastered-basic-action-abilities/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/toy-challenge.webp",
+      "alt": "Toy Challenge tasks testing perception, exploration, control, and induction through interactive play",
+      "width": 1400,
+      "height": 831
+    }
+  },
+  {
     "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
     "authors": "Yanlin Li, Tianjie Ju, Kaixin Li, Yuchen Tian, Shidong Cao, Zhiyong Huang, Yanyu Chen, Xiangru Jian, Yan Yang, Pengfei Zhou, Meng Luo, Ziyang Luo, Hongzhan Lin",
     "venue": "",

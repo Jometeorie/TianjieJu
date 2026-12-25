@@ -1,6 +1,51 @@
 [
   {
     "date": "2026.12",
+    "icon": "📢",
+    "text": "We are excited to organize PLACE, an ICME 2027 Special Session on Persistent Location-Aware Agents in Complex and Evolving Geospatial Spaces! We welcome submissions by January 10, 2027 (AoE).",
+    "link": {
+      "label": "ICME 2027 Special Session",
+      "url": "https://2027.ieeeicme.org/authors/initial-author-instructions"
+    }
+  },
+  {
+    "date": "2026.12",
+    "icon": "🚀",
+    "text": "We are excited to release CellScientist, an AI research agent for single-cell and spatial omics!",
+    "link": {
+      "label": "CellScientist",
+      "url": "https://cellscientist.github.io/"
+    }
+  },
+  {
+    "date": "2026.12",
+    "icon": "🚀",
+    "text": "We are excited to release Omni-Agent, an open-source framework that lets language models reason about data ranging from satellite images to vibration signals!",
+    "link": {
+      "label": "Omni-Agent",
+      "url": "https://omni-verses.github.io/Omni-Agent/"
+    }
+  },
+  {
+    "date": "2026.12",
+    "icon": "🚀",
+    "text": "We are excited to release Spatial Intelligence, a handbook on how AI systems perceive, reason about, and act in the physical world!",
+    "link": {
+      "label": "Spatial Intelligence",
+      "url": "https://spatial-agi.github.io/"
+    }
+  },
+  {
+    "date": "2026.12",
+    "icon": "🚀",
+    "text": "We are excited to release Toy Challenge, a benchmark that uses interactive toys to test how well visual agents explore, manipulate, and learn from their surroundings!",
+    "link": {
+      "label": "Toy Challenge",
+      "url": "https://arkevo.ai/blog/how-well-have-visual-agents-mastered-basic-action-abilities/"
+    }
+  },
+  {
+    "date": "2026.12",
     "icon": "🎉",
     "text": "Our paper UrbanGround has been accepted to ICLR 2027. See you in California!",
     "link": {
