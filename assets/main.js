@@ -192,7 +192,7 @@ function buildPubCard(pub) {
   const figure = image ? `
     <a class="pub-figure" href="${escapeAttr(image.src)}" data-publication-figure
        data-title="${title}" aria-label="Enlarge overview figure: ${title}">
-      <img src="${escapeAttr(image.src)}" alt="${escapeAttr(image.alt)}"
+      <img src="${escapeAttr(image.thumbnail || image.src)}" alt="${escapeAttr(image.alt)}"
            width="${Number(image.width)}" height="${Number(image.height)}"
            loading="lazy" decoding="async" />
     </a>` : "";

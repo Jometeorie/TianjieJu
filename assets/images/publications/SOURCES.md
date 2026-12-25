@@ -20,8 +20,9 @@ Local image `omni-agent.webp` (784 × 382) shows the overview from the paper, co
 
 ## Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
 
-Local image `spatial-intelligence.webp` (1500 × 1889) reproduces the illustrated handbook overview from the project page.
+The project page provides the illustrated handbook overview in two sizes, `spatial-intelligence-sm.webp` (760 × 957) for the list and `spatial-intelligence.webp` (1500 × 1889) for the enlarged view.
 
+- Thumbnail: https://spatial-agi.github.io/assets/img/world-sm.webp
 - Source: https://spatial-agi.github.io/assets/img/world.webp
 - Paper and attribution: https://arxiv.org/abs/2612.31362
 
