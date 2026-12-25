@@ -340,10 +340,20 @@ function initPublicationFigures() {
     const link = event.target.closest("[data-publication-figure]");
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    image.src = link.href;
-    image.alt = link.querySelector("img").alt;
+    const preview = link.querySelector("img");
+    image.src = preview.src;
+    image.alt = preview.alt;
     title.textContent = link.dataset.title;
     dialog.showModal();
+
+    // Keep the preview visible if the larger image is slow or unavailable.
+    if (link.href !== preview.src) {
+      const original = new Image();
+      original.onload = () => {
+        if (dialog.open && image.src === preview.src) image.src = original.src;
+      };
+      original.src = link.href;
+    }
   });
 
   dialog.querySelector(".figure-dialog-close").addEventListener("click", () => dialog.close());
