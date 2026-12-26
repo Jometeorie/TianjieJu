@@ -1,16 +1,16 @@
 :root {
-  --bg: #eef6ee;
+  --bg: #f4f9f4;
   --fg: #242820;
   --muted: #58675c;
-  --line: #d8e5d8;
-  --card: #fbfdfb;
-  --surface: #e6f0e6;
+  --line: #dce8dd;
+  --card: #fdfefd;
+  --surface: #edf5ed;
   --shadow: 0 1px 3px rgba(35, 62, 43, 0.08);
   --radius: 14px;
   --radius-sm: 10px;
   --max: 1280px;
   --accent: #374151;
-  --accent-soft: #e1ede2;
+  --accent-soft: #e6f1e7;
 }
 
 * {

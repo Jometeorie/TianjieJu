@@ -20,10 +20,11 @@ Local image `omni-agent.webp` (784 × 382) shows the overview from the paper, co
 
 ## Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
 
-The project page provides the illustrated handbook overview in two sizes, `spatial-intelligence-sm.webp` (760 × 957) for the list and `spatial-intelligence.webp` (1500 × 1889) for the enlarged view.
+Figure 2.1 shows how an AI system interacts with its environment. The handbook provides `spatial-intelligence-framework-sm.webp` (900 × 446) for the list and `spatial-intelligence-framework.webp` (2000 × 992) for the enlarged view.
 
-- Thumbnail: https://spatial-agi.github.io/assets/img/world-sm.webp
-- Source: https://spatial-agi.github.io/assets/img/world.webp
+- Figure: https://spatial-agi.github.io/read/2.1/#Ch2.F1
+- Thumbnail: https://spatial-agi.github.io/assets/figures/figures/part1/si_framework_v2.thumb.webp
+- Source: https://spatial-agi.github.io/assets/figures/figures/part1/si_framework_v2.webp
 - Paper and attribution: https://arxiv.org/abs/2612.31362
 
 ## Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?

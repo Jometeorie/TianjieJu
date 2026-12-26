@@ -1,5 +1,28 @@
 [
   {
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu (Bryan) Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, Elisa Ricci, Nanyun Peng, Paul Pu Liang, Ziwei Liu, Heng Ji, Steven K. Feiner, Kai-Wei Chang, Jianfei Cai, Jiebo Luo, Yong Jae Lee, Nicu Sebe, Andrew J. Davison, Ming-Hsuan Yang, Hao Fei",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31362",
+      "huggingface": "https://huggingface.co/papers/2612.31362",
+      "pdf": "https://arxiv.org/pdf/2612.31362",
+      "code": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+      "project": "https://spatial-agi.github.io/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/spatial-intelligence-framework.webp",
+      "thumbnail": "./assets/images/publications/spatial-intelligence-framework-sm.webp",
+      "alt": "How an AI system perceives its environment, reasons about space, predicts outcomes, and acts",
+      "width": 900,
+      "height": 446
+    }
+  },
+  {
     "title": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data",
     "authors": "Yuyang Sun, Tianjie Ju, Xiaotian Wang, Hao Fei",
     "venue": "",
@@ -40,29 +63,6 @@
       "alt": "Omni-Agent answering questions about a satellite image, a vibration signal, and a video",
       "width": 784,
       "height": 382
-    }
-  },
-  {
-    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-    "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu (Bryan) Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, Elisa Ricci, Nanyun Peng, Paul Pu Liang, Ziwei Liu, Heng Ji, Steven K. Feiner, Kai-Wei Chang, Jianfei Cai, Jiebo Luo, Yong Jae Lee, Nicu Sebe, Andrew J. Davison, Ming-Hsuan Yang, Hao Fei",
-    "venue": "",
-    "year": 2026,
-    "kind": "",
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.31362",
-      "huggingface": "https://huggingface.co/papers/2612.31362",
-      "pdf": "https://arxiv.org/pdf/2612.31362",
-      "code": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-      "project": "https://spatial-agi.github.io/"
-    },
-    "first_author": false,
-    "status_rank": 0,
-    "image": {
-      "src": "./assets/images/publications/spatial-intelligence.webp",
-      "thumbnail": "./assets/images/publications/spatial-intelligence-sm.webp",
-      "alt": "Illustrated map of the handbook, from spatial representations at the center to real-world applications along the coast",
-      "width": 760,
-      "height": 957
     }
   },
   {

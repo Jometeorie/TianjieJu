@@ -150,7 +150,7 @@ function parseGitHubRepo(rawUrl) {
 
 function buildGitHubStarBadge({ owner, repo }) {
   const badgePath = `${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
-  const badgeUrl = `https://img.shields.io/github/stars/${badgePath}?style=flat&label=&color=ece7dd`;
+  const badgeUrl = `https://img.shields.io/github/stars/${badgePath}?style=flat&label=&color=e6f1e7`;
   const description = `Live GitHub star count for ${owner}/${repo}`;
 
   return `<img
